@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Super Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- START SCREEN -->
+  <div id="startScreen" class="screen active">
+    <h1>🔥 Super Quiz Master</h1>
+
+    <h2>Select Category</h2>
+    <select id="categorySelect">
+      <option value="html">HTML</option>
+      <option value="css">CSS</option>
+      <option value="js">JavaScript</option>
+      <option value="general">General Knowledge</option>
+    </select>
+
+    <h2>Select Difficulty</h2>
+    <select id="difficultySelect">
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+
+    <button id="startBtn" class="btn">Start Quiz</button>
+
+    <div class="toggle-area">
+      <label class="switch">
+        <input type="checkbox" id="themeToggle" />
+        <span class="slider round"></span>
+      </label>
+      <span class="mode-text">Dark Mode</span>
+
+      <label class="switch sound-switch">
+        <input type="checkbox" id="soundToggle" checked />
+        <span class="slider round"></span>
+      </label>
+      <span class="mode-text">Sound</span>
+    </div>
+  </div>
+
+  <!-- QUIZ SCREEN -->
+  <div id="quizScreen" class="screen">
+    <div class="top-bar">
+      <div id="questionCount"></div>
+      <div id="timer">20s</div>
+      <div id="globalTimer">0:00</div>
+    </div>
+
+    <div id="progressBar">
+      <div id="progressFill"></div>
+    </div>
+
+    <h2 id="question"></h2>
+    <div id="options"></div>
+
+    <button id="nextBtn" class="btn">Next</button>
+  </div>
+
+  <!-- RESULT SCREEN -->
+  <div id="resultScreen" class="screen">
+    <h1>🎉 Quiz Completed!</h1>
+    <canvas id="confettiCanvas"></canvas>
+
+    <h2 id="finalScore"></h2>
+    <h3 id="bestScore"></h3>
+
+    <button id="reviewBtn" class="btn">Review Answers</button>
+    <button id="restartBtn" class="btn restart">Restart</button>
+  </div>
+
+  <!-- REVIEW SCREEN -->
+  <div id="reviewScreen" class="screen">
+    <h1>📘 Review Answers</h1>
+    <div id="reviewContainer"></div>
+    <button id="homeBtn" class="btn">Back to Home</button>
+  </div>
+
+  <audio id="correctSound" src="https://cdn.pixabay.com/audio/2022/03/15/audio_5b6abf7fda.mp3"></audio>
+  <audio id="wrongSound" src="https://cdn.pixabay.com/audio/2022/03/15/audio_6f8fe5f9bd.mp3"></audio>
+
+  <script src="script.js"></script>
+ </body>
+</html> 
+
+
+
+
